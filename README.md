@@ -15,7 +15,7 @@ A high-performance CLI tool to recursively read and concatenate files for LLM co
 Clone the repository and install with Cargo:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/iman38/file-concatenator.git
 cd file-concatenator
 cargo install --path .
 ```
@@ -143,7 +143,7 @@ Content (stdout/file):
 [package]
 name = "my-project"
 version = "0.1.0"
-edition = "2021"
+edition = "2024"
 
 [dependencies]
 serde = "1.0"
@@ -168,4 +168,4 @@ XML tags provide clear boundaries that LLMs can reliably parse, avoiding confusi
 
 ## License
 
-[Add your license here]
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
