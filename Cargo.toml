@@ -1,0 +1,14 @@
+[package]
+name = "file-concatenator"
+version = "0.1.0"
+edition = "2024" # As requested
+
+[dependencies]
+# For efficient, recursive directory walking
+walkdir = "2.5.0"
+
+# For robust and ergonomic command-line argument parsing
+clap = { version = "4.5.4", features = ["derive"] }
+
+# For flexible and easy-to-use application-level error handling
+anyhow = "1.0.82"
