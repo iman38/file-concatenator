@@ -4,11 +4,17 @@ version = "0.1.0"
 edition = "2024" # As requested
 
 [dependencies]
-# For efficient, recursive directory walking
-walkdir = "2.5.0"
+# For efficient, recursive directory walking with Git ignore support
+ignore = "0.4"
+
+# For high-performance glob matching
+globset = "0.4"
 
 # For robust and ergonomic command-line argument parsing
-clap = { version = "4.5.4", features = ["derive"] }
+clap = { version = "4.5.54", features = ["derive"] }
 
 # For flexible and easy-to-use application-level error handling
-anyhow = "1.0.82"
+anyhow = "1.0.100"
+
+# For LLM-compatible token counting
+tiktoken-rs = "0.9.1"
